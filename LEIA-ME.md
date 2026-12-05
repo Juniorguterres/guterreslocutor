@@ -80,6 +80,15 @@ O Claude Code lê o `CLAUDE.md` automaticamente.
 
 ---
 
+## Últimas alterações
+
+- **05/12/2026:** o player do SoundCloud ficou mais estreito, com espaço nas laterais, e a janela
+  roxa em volta dele foi ajustada ao player (mais estreita e com o mesmo espaço em todos os lados).
+  A faixa de palavras rolando (entre Serviços e Como Funciona) ficou cerca de 35% menor.
+  Os detalhes técnicos estão no `CLAUDE.md`.
+
+---
+
 ## Backup de emergência
 
 O site está guardado de três formas:

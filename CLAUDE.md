@@ -130,6 +130,18 @@ branca viraria um bloco. No mobile o card tem 176×96 e nada pode passar da bord
 **Player SoundCloud "ao vivo"**: o iframe aponta para o **perfil** `soundcloud.com/lc-junior-locutor`,
 não para faixas fixas. Faixas novas e públicas aparecem sozinhas. **Nunca** troque por uma playlist
 ou lista fixa de faixas. Cor do player: `color=%23e18b34`.
+- **Tamanho e respiro (05/12/2026, pedido do cliente):** o card roxo `.console` tem `max-width:1080px`
+  e fica centralizado. Uma variável `--pad` controla o espaço interno: **32px** no desktop e **16px**
+  no celular. O iframe usa `width:calc(100% - var(--pad)*2)`, `margin:var(--pad) auto` e
+  `border-radius:12px`; a barra de cima (`.console-bar`) e o rodapé (`.console-foot`) usam o mesmo
+  `--pad` nas laterais, para tudo ficar alinhado com as bordas do player. Não volte o player para
+  largura total nem o card para a largura da seção. Para ajustar o respiro, mude só o `--pad`.
+  Altura do player: 520px (desktop) / 450px (celular).
+
+**Faixa de palavras (`.marquee`)**: reduzida a pedido do cliente (05/12/2026). Valores atuais:
+`padding:16px 0`; palavras em `clamp(20px,2.6vw,36px)` e as em itálico vazado em
+`clamp(23px,3vw,42px)`; `gap:36px`; `padding:0 18px`; bolinha laranja de 10px. Altura da faixa:
+~82px no desktop e ~60px no celular. Não volte a aumentar. Velocidade (`38s`) mantida.
 
 **Card de e-mail**: tudo com a classe `.mailLink` abre o card `#mailModal`, que **copia o e-mail
 automaticamente** (Clipboard API com fallback `execCommand`) e mostra "✓ E-MAIL COPIADO". Tem os
@@ -190,6 +202,8 @@ sem o Claude ter acesso ao GitHub").
 - Textos do Sobre e dos serviços vieram da bio do Junior no SoundCloud. Não invente números,
   anos de carreira, prêmios ou depoimentos.
 - Domínio oficial: **guterreslocutor.com.br**, apontado para o GitHub Pages do repositório do Junior.
+- 05/12/2026: player do SoundCloud mais estreito, com respiro nas laterais, e card roxo ajustado ao
+  player (máx. 1080px, espaço interno uniforme). Faixa de palavras rolando ~35% menor.
 
 ## 10. Backup e restauração
 
