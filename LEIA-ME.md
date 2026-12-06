@@ -12,7 +12,7 @@ sem desconfigurar o que já foi feito.
 
 | Arquivo / pasta | Para que serve |
 |---|---|
-| `CLAUDE.md` | **Manual para o Claude.** Tem tudo sobre o site: cores, seções, funções, regras e decisões já tomadas. O Claude lê esse arquivo sozinho quando a pasta está conectada. |
+| `CLAUDE.md` | **Manual para o Claude.** Tem tudo sobre o site: cores, seções, funções e regras. O Claude lê esse arquivo sozinho quando a pasta está conectada. |
 | `LEIA-ME.md` | Este guia, para você. |
 | `index.html` | O site inteiro. |
 | `assets/` | Foto do Junior e ícones da aba do navegador. |
@@ -80,22 +80,13 @@ O Claude Code lê o `CLAUDE.md` automaticamente.
 
 ---
 
-## Últimas alterações
-
-- **05/12/2026:** o player do SoundCloud ficou mais estreito, com espaço nas laterais, e a janela
-  roxa em volta dele foi ajustada ao player (mais estreita e com o mesmo espaço em todos os lados).
-  A faixa de palavras rolando (entre Serviços e Como Funciona) ficou cerca de 35% menor.
-  Os detalhes técnicos estão no `CLAUDE.md`.
-
----
-
 ## Backup de emergência
 
 O site está guardado de três formas:
 
 1. **Pasta `_backup/`** (nesta pasta): tem o arquivo `site-junior-guterres-2026-12-05.zip` com
    o site completo e as instruções `COMO-RESTAURAR.md`.
-2. **No GitHub, uma cópia congelada da versão final:** branch `backup-2026-12-05`. Para baixar:
+2. **No GitHub, uma cópia congelada do site:** branch `backup-2026-12-05`. Para baixar:
    https://github.com/Juniorguterres/guterreslocutor/archive/refs/heads/backup-2026-12-05.zip
    (não edite essa branch; ela é só para guardar)
 3. **Histórico do GitHub:** toda alteração fica registrada e pode ser desfeita.
